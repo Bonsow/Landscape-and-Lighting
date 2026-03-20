@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+	<meta charset="utf-8">
+	<title>MCSC</title>
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<link rel="stylesheet" type="text/css" media="screen" href="css/styles.min.css">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"/>
+
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    <link rel="manifest" href="/site.webmanifest">
+
+
+<!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Martian+Mono:wght@100..800&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+<div id="headerWrapper">
+	<header>
+        <img src="images/logo1x.webp" alt="House Logo for Definitely Architecture" width="50" height="50" srcset="images/logo2x.webp 1x, images/logo1x.webp 2x, images/logo3x.webp 3x">
+		<span>Specner's Minecraft Screenshots</span>
+        <button id="navBtn"></button>
+	</header>
+</div><!-- end header wrapper -->
+    
+<div id="navWrapper">
+    <nav>
+        <ul id="theNav">
+            <li><a href="#">Clients</a></li>
+            <li class="parent"><a href="#">Services</a>
+                <ul>
+                    <li><a href="">Screenshotting</a></li>
+                    <li><a href="">Minecraft</a></li>
+                    <li><a href="">Video Game Addiction Rehab or something</a></li>
+                </ul>
+            </li>
+            <li class="active"><a href="#">Best Practices</a></li>
+            <li class="parent"><a href="#">Our Team</a>
+                <ul>
+                    <li><a href="">Mr. Sir</a></li>
+                    <li><a href="">Mrs. Mam</a></li>
+                    <li><a href="">Dr. Individual</a></li>
+                </ul>
+            </li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+    </nav>
+</div> <!-- end nav wrapper -->
+
+<!-- lazy fix for weird elemet layering, I know this is bad and I'll fix if it's needed but idk why the nav is layering like that-->
+<br>
+<br>
+<br>
+<br>
+
+<div id="mainWrapper">
+    <main>
+
+        <h1>Swipper no swipping</h1>
+   
+        <div class="swiper">
+            <!-- Additional required wrapper -->
+            <div class="swiper-wrapper">
+                <!-- Slides -->
+                <div class="swiper-slide">
+                    <picture>
+                        <source srcset="images/smallImg1.webp" media="(max-width: 400px)">
+                        <source srcset="images/mediumImg1.webp" media="(max-width: 800px)">
+                        <img src="images/largeImg1.webp" alt="Minecraft Screenshot">
+                    </picture>
+                </div>
+                <div class="swiper-slide">
+                    <picture>
+                        <source srcset="images/smallImg2.webp" media="(max-width: 400px)">
+                        <source srcset="images/mediumImg2.webp" media="(max-width: 800px)">
+                        <img src="images/largeImg2.webp" alt="Minecraft Screenshot">
+                    </picture>
+                </div>
+                <div class="swiper-slide">
+                    <picture>
+                        <source srcset="images/smallImg3.webp" media="(max-width: 400px)">
+                        <source srcset="images/mediumImg3.webp" media="(max-width: 800px)">
+                        <img src="images/largeImg3.webp" alt="Minecraft Screenshot">
+                    </picture>
+                </div>
+            </div>
+            <!-- If we need pagination -->
+            <div class="swiper-pagination"></div>
+        </div>
+
+        <div id="maskedImages">
+            <section>
+                <img src="images/bodyImg1.webp" alt="minecraft screenshot" width="350" height="200" class="terrainMask">
+                <h2>title</h2>
+            </section>
+            <section>
+                <img src="images/bodyImg2.webp" alt="minecraft screenshot" width="350" height="200" class="creeperMask">
+                <h2>title</h2>
+            </section>
+            <section>
+                <img src="images/bodyImg3.webp" alt="minecraft screenshot" width="350" height="200" class="terrainMask">
+                <h2>title</h2>
+            </section>
+            <section>
+                <img src="images/bodyImg4.webp" alt="minecraft screenshot" width="350" height="200" class="creeperMask">
+                <h2>title</h2>
+            </section>
+        </div>
+    
+        <h1>People ane their faces</h1>
+
+        <div class="profiles">
+            <section>
+                <img src="images/profile1.webp" alt="Charlie the dog" height="200" width="200">
+                <p>This is Charlie, and even though hs is very lazy everyone still loves him. He also aslo really old so that's cool too I think</p>
+            </section>
+            <section>
+                <img src="images/profile2.webp" alt="Cousin Packer" height="200" width="200">
+                <p>This is packer, a profesional gamer that somehow never uses the internet and never understands the references that I make.</p>
+            </section>
+        </div>
+
+    </main>
+</div><!-- end main wrapper -->
+    
+<div id="footerWrapper">
+    <footer>
+        <p>&copy;2026 Spencer Anderson</p>
+    </footer>
+</div> <!-- end footer wrapper -->
+<script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+<script src="js/scripts.js" type="module"></script>
+</body>
+</html> 

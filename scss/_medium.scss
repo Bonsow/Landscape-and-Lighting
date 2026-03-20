@@ -1,0 +1,67 @@
+/* NAVIGATION STUFF GOES HERE  */
+#navBtn {
+    display: none;
+}
+
+#theNav {
+    background-color: $accentColor;
+    display: flex;
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+
+    li {
+        border-right: 1px solid rgba($color: #000000, $alpha: .1);
+    }
+
+    li a {
+        padding: 0.9rem 1.2rem;
+        display: block;
+        color: white;
+        text-decoration: none;
+    }
+
+    li a:hover {
+        background-color: rgba($color: #000000, $alpha: .3);
+    }
+
+    li.parent > a::before {
+        content: "\25BC";
+        font-size: 1rem;
+        color: rgba($color: #ffffff, $alpha: 1);
+    }
+
+    li.active a {
+        background-color: $secondaryColor;
+    }
+    li ul {
+        background-origin: $primaryColor;
+        list-style-type: none;
+        padding: 0;
+        position: absolute;
+        left: -999rem;
+    }
+    li ul li {
+        border-top: 1px solid rgba($color: #000000, $alpha: .5);
+    }
+    li:hover ul {
+        left: auto;
+        background-color: $primaryColor;
+    }
+}
+
+#maskedImages {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+// profiles
+
+div.profiles {
+    section {
+        display: grid;
+        grid-template-columns: 150px auto;
+        padding: 0.75rem;
+        column-gap: 5px;    
+    } // end of section
+} // end of profiles

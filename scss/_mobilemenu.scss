@@ -1,0 +1,68 @@
+#navBtn {
+    border: none;
+    background: none;
+    font-size: 2rem;
+    color: #555;
+    width: 44px;
+    height: 44px;
+    cursor: pointer;
+
+    &::before {
+        content: "\2630";
+    }
+} //end of the nav button
+
+#navBtn.open::before {
+    content: "\2715";
+    font-size: 1.6rem;
+} //end open button
+
+#theNav {
+    background-color: $accentColor;
+    height: 0;
+    overflow: hidden;
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+
+    li a {
+        display: block;
+        padding: .75rem 2vw;
+        font-size: 14px;
+        color: white;
+        text-decoration: none;
+        border-top: 1px solid rgba($color: #000000, $alpha: .2);
+    }
+
+    li.active a {
+        background-color: $secondaryColor;
+    }
+
+    li a:hover {
+        background-color: rgba($color: #000000, $alpha: .3);
+    }
+
+    &.open {
+        height: auto;
+    }
+} //end of this stuff I guess its the nav but not the children items in the nav
+
+
+
+.parent>a::after {
+    content: "\25BC";
+    font-size: .75rem;
+    color: rgba($color: #ffffff, $alpha: .5);
+    float: right;
+}
+
+.parent ul {
+    list-style-type: none;
+    padding: 0;
+    background-color: $primaryColor;
+    display: none;
+}
+
+.parent:hover ul {
+    display: block;
+}
